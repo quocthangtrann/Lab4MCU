@@ -1,0 +1,6 @@
+sched.c:16:13:SCH_Delete_Task_Internal	16	static
+sched.c:24:6:SCH_Init	16	static
+sched.c:33:6:SCH_Update	16	static
+sched.c:48:10:SCH_Add_Task	32	static
+sched.c:75:6:SCH_Dispatch_Tasks	24	static
+sched.c:99:9:SCH_Delete_Task	24	static
